@@ -21,7 +21,7 @@ export default function ErrorPage({ error, reset }: ErrorPageProps) {
   return (
     <>
       <Header />
-      <main id="main" tabIndex={-1} className="flex-1 pt-[104px] outline-none max-[980px]:pt-[84px]">
+      <main id="main" tabIndex={-1} className="flex-1 pt-[104px] outline-none max-[980px]:pt-[72px]">
         <Container className="py-20 sm:py-28">
           <div className="max-w-xl">
             <h1 className="font-heading text-[clamp(36px,4.2vw,56px)] leading-[1.08] font-medium tracking-[-0.025em] text-ink">

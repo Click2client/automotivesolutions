@@ -21,8 +21,8 @@ export function Header() {
     <header
       className={`fixed inset-x-0 top-0 z-50 flex items-center justify-between bg-[rgba(255,255,255,0.92)] px-[clamp(20px,5vw,72px)] backdrop-blur-[12px] motion-safe:transition-[height,box-shadow] motion-safe:duration-[350ms] motion-safe:ease-in-out ${
         compact
-          ? "h-[76px] shadow-[0_1px_0_#E6E4E0] max-[980px]:h-[68px]"
-          : "h-[104px] max-[980px]:h-[84px]"
+          ? "h-[76px] shadow-[0_1px_0_#E6E4E0] max-[980px]:h-16"
+          : "h-[104px] max-[980px]:h-[72px]"
       }`}
     >
       <Link href="/#main" aria-label="Automotive Solutions – naar boven" className="flex items-center">
@@ -34,8 +34,8 @@ export function Header() {
           priority
           className={`w-auto max-w-[42vw] object-contain ${
             compact
-              ? "h-[52px] max-[980px]:h-11"
-              : "h-[72px] max-[980px]:h-14"
+              ? "h-[52px] max-[980px]:h-10"
+              : "h-[72px] max-[980px]:h-12"
           }`}
         />
       </Link>
