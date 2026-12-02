@@ -55,7 +55,7 @@ export function Process({ process }: { process: ProcessContent }) {
     <section
       id="werkwijze"
       ref={sectionRef}
-      className="scroll-mt-[100px] motion-safe:min-[981px]:h-[280vh]"
+      className="scroll-mt-4 min-[981px]:scroll-mt-[100px] motion-safe:min-[981px]:h-[280vh]"
     >
       <div
         ref={innerRef}

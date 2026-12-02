@@ -16,7 +16,7 @@ export function Services({ services }: { services: ServicesContent }) {
   return (
     <section
       id="diensten"
-      className="scroll-mt-[100px] border-y border-line bg-surface-warm px-[clamp(20px,5vw,72px)] py-[clamp(80px,10vw,140px)]"
+      className="scroll-mt-4 min-[981px]:scroll-mt-[100px] border-y border-line bg-surface-warm px-[clamp(20px,5vw,72px)] py-[clamp(80px,10vw,140px)]"
     >
       <div className="mx-auto max-w-[1320px]">
         <div data-reveal className="mb-[clamp(48px,6vw,80px)] max-w-[720px]">

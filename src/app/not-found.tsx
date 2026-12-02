@@ -8,7 +8,7 @@ export default function NotFound() {
   return (
     <>
       <Header />
-      <main id="main" tabIndex={-1} className="flex-1 pt-[104px] outline-none max-[980px]:pt-[72px]">
+      <main id="main" tabIndex={-1} className="flex-1 outline-none min-[981px]:pt-[104px]">
         <Container className="py-20 sm:py-28">
           <div className="max-w-xl">
             <p className="text-[13px] font-semibold tracking-[0.14em] text-primary uppercase">404</p>

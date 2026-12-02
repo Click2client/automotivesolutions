@@ -17,7 +17,7 @@ type ContactContent = {
 
 export function ContactSection({ contact }: { contact: ContactContent }) {
   return (
-    <section id="contact" className="scroll-mt-[100px] px-[clamp(20px,5vw,72px)] py-[clamp(80px,10vw,140px)]">
+    <section id="contact" className="scroll-mt-4 min-[981px]:scroll-mt-[100px] px-[clamp(20px,5vw,72px)] py-[clamp(80px,10vw,140px)]">
       <div className="mx-auto grid max-w-[1320px] items-start gap-[clamp(40px,6vw,120px)] min-[981px]:grid-cols-2">
         <div data-reveal>
           <p className="mb-5 text-[13px] font-semibold tracking-[0.14em] text-primary uppercase">

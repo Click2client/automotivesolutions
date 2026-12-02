@@ -9,7 +9,7 @@ export default function SiteLayout({ children }: { children: ReactNode }) {
   return (
     <div className="flex min-h-full flex-1 flex-col max-[980px]:pb-[72px]">
       <Header />
-      <main id="main" tabIndex={-1} className="flex-1 pt-[104px] outline-none max-[980px]:pt-[72px]">
+      <main id="main" tabIndex={-1} className="flex-1 outline-none min-[981px]:pt-[104px]">
         {children}
       </main>
       <Footer />
