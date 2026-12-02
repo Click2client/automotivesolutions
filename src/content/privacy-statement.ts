@@ -88,7 +88,7 @@ export const privacyStatementContent = {
           type: "bullets",
           items: [
             "Vercel, voor het hosten van de website.",
-            "Resend, voor het afleveren van e-mail uit het contactformulier.",
+            "SMTP2GO, voor het afleveren van e-mail uit het contactformulier.",
             "Cloudflare, voor de spamcontrole (Turnstile) op het formulier.",
             "Google, voor Tag Manager en Analytics, alleen nadat u daarvoor toestemming heeft gegeven via de cookiemelder.",
           ],

@@ -21,4 +21,4 @@ alwaysApply: false
 ## Teksten
 - Je bent geen jurist. Maak voor juridische pagina's alleen een duidelijke **structuur met koppen en voorbeeldtekst**, en zet bovenaan een opvallende melding dat de tekst een voorbeeld is en door de klant of een jurist moet worden aangevuld.
 - Presenteer voorbeeldtekst nooit als juridisch advies en verzin geen gegevens over verwerkers, bewaartermijnen of doelen.
-- Een privacyverklaring bevat minimaal koppen voor: wie is verantwoordelijk, welke gegevens, doelen en grondslagen, bewaartermijnen, delen met derden (zoals Google, Resend, Vercel, Cloudflare), rechten van betrokkenen, klachten bij de Autoriteit Persoonsgegevens, en contact.
+- Een privacyverklaring bevat minimaal koppen voor: wie is verantwoordelijk, welke gegevens, doelen en grondslagen, bewaartermijnen, delen met derden (zoals Google, SMTP2GO, Vercel, Cloudflare), rechten van betrokkenen, klachten bij de Autoriteit Persoonsgegevens, en contact.

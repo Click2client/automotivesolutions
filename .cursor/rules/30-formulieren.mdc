@@ -25,9 +25,9 @@ alwaysApply: false
 - Alternatief, alleen als de gebruiker daarom vraagt: **Google reCAPTCHA v3** met `NEXT_PUBLIC_RECAPTCHA_SITE_KEY` en `RECAPTCHA_SECRET_KEY`, verificatie op de server via `https://www.google.com/recaptcha/api/siteverify` en een minimale score van 0.5. Gebruik nooit beide tegelijk.
 
 ## E-mail versturen
-- Via **Resend** in `src/lib/mail.ts`, met `RESEND_API_KEY`.
+- Via **SMTP2GO** in `src/lib/mail.ts`, met `SMTP2GO_API_KEY`. De aanroep gaat naar `https://api.smtp2go.com/v3/email/send` vanaf de server. Geen extra npm-pakket.
 - Lukt het versturen niet, toon de bezoeker dan een duidelijke foutmelding met het telefoonnummer en e-mailadres uit `site.ts`, zodat het bericht niet ongemerkt verloren gaat. Meld nooit "verzonden" als de mail niet is verstuurd.
-- Afzender `CONTACT_FROM_EMAIL` (moet op een bij Resend geverifieerd domein staan), ontvanger `CONTACT_TO_EMAIL`, en `replyTo` = het e-mailadres dat de bezoeker invulde.
+- Afzender `CONTACT_FROM_EMAIL` (moet op een bij SMTP2GO geverifieerd domein staan), ontvanger `CONTACT_TO_EMAIL`. Vraagt het formulier een e-mailadres, zet dat dan als `replyTo`.
 
 ## Privacy (AVG)
 - Vraag alleen de velden die echt nodig zijn.

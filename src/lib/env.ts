@@ -28,7 +28,7 @@ const schema = z.object({
   NEXT_PUBLIC_ANALYTICS_DEBUG: z.string().trim(),
   NEXT_PUBLIC_TURNSTILE_SITE_KEY: z.string().trim(),
   TURNSTILE_SECRET_KEY: z.string().trim(),
-  RESEND_API_KEY: z.string().trim(),
+  SMTP2GO_API_KEY: z.string().trim(),
   CONTACT_FROM_EMAIL: optionalEmail,
   CONTACT_TO_EMAIL: optionalEmail,
   VERCEL_ENV: z.string().trim().optional(),
@@ -46,7 +46,7 @@ function loadEnv() {
     NEXT_PUBLIC_ANALYTICS_DEBUG: read("NEXT_PUBLIC_ANALYTICS_DEBUG"),
     NEXT_PUBLIC_TURNSTILE_SITE_KEY: read("NEXT_PUBLIC_TURNSTILE_SITE_KEY"),
     TURNSTILE_SECRET_KEY: read("TURNSTILE_SECRET_KEY"),
-    RESEND_API_KEY: read("RESEND_API_KEY"),
+    SMTP2GO_API_KEY: read("SMTP2GO_API_KEY"),
     CONTACT_FROM_EMAIL: read("CONTACT_FROM_EMAIL"),
     CONTACT_TO_EMAIL: read("CONTACT_TO_EMAIL"),
     VERCEL_ENV: process.env.VERCEL_ENV,
@@ -67,7 +67,7 @@ export const env = loadEnv();
 
 export function isMailConfigured(): boolean {
   return Boolean(
-    env.RESEND_API_KEY && env.CONTACT_FROM_EMAIL && env.CONTACT_TO_EMAIL,
+    env.SMTP2GO_API_KEY && env.CONTACT_FROM_EMAIL && env.CONTACT_TO_EMAIL,
   );
 }
 

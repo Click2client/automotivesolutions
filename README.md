@@ -2,7 +2,7 @@
 
 Dit is een herbruikbare website voor klanten van Click2Client. Elke nieuwe klant begint met een kopie van dit project. De voorbeeldteksten, kleuren en bedrijfsgegevens van Voorbeeldbedrijf B.V. laten zien wat je per klant vervangt.
 
-De site is gebouwd met Next.js (App Router), React, TypeScript en Tailwind CSS. De pagina's staan in `src/app/`. De teksten staan los in `src/content/`. Het contactformulier wordt op de server gecontroleerd, beschermd met Cloudflare Turnstile en verstuurd via Resend. Statistieken lopen via Google Tag Manager, pas nadat de bezoeker toestemming heeft gegeven. De site is bedoeld om op Vercel te draaien, met de code op GitHub.
+De site is gebouwd met Next.js (App Router), React, TypeScript en Tailwind CSS. De pagina's staan in `src/app/`. De teksten staan los in `src/content/`. Het contactformulier wordt op de server gecontroleerd, beschermd met Cloudflare Turnstile en verstuurd via SMTP2GO. Statistieken lopen via Google Tag Manager, pas nadat de bezoeker toestemming heeft gegeven. De site is bedoeld om op Vercel te draaien, met de code op GitHub.
 
 ## Nieuwe klantsite maken
 
@@ -29,7 +29,7 @@ In Cursor kun je bijvoorbeeld vragen: "Pas in `src/content/home.ts` de hero-teks
 Klantsites hebben een **Pro-abonnement** op Vercel nodig.
 
 1. Importeer de GitHub-repository in Vercel.
-2. Ga naar **Settings**, **Environment Variables** en vul dezelfde variabelen in als in `.env.local`, voor Production en Preview. Zet op Production de echte Turnstile-sleutels en de Resend-sleutel. Laat `NEXT_PUBLIC_ANALYTICS_DEBUG` leeg.
+2. Ga naar **Settings**, **Environment Variables** en vul dezelfde variabelen in als in `.env.local`, voor Production en Preview. Zet op Production de echte Turnstile-sleutels en de SMTP2GO-sleutel. Laat `NEXT_PUBLIC_ANALYTICS_DEBUG` leeg.
 3. Koppel het domein van de klant bij **Settings**, **Domains**.
 
 `.env.local` blijft alleen op je computer. Dat bestand gaat niet naar GitHub.
@@ -37,7 +37,7 @@ Klantsites hebben een **Pro-abonnement** op Vercel nodig.
 ## Waar de sleutels vandaan komen
 
 - **Turnstile:** Cloudflare-dashboard, Turnstile, een widget voor het domein van de klant. De sitekey wordt `NEXT_PUBLIC_TURNSTILE_SITE_KEY`. Het secret wordt `TURNSTILE_SECRET_KEY`. De sleutels in `.env.example` zijn openbare testsleutels en mogen niet live blijven staan.
-- **Resend:** een API-sleutel uit het Resend-dashboard (`RESEND_API_KEY`). Verifieer daar ook het afzenderdomein. `CONTACT_FROM_EMAIL` moet op dat domein staan. `CONTACT_TO_EMAIL` is de inbox die de berichten ontvangt.
+- **SMTP2GO:** een API-sleutel uit het SMTP2GO-dashboard, onder Sending en API Keys (`SMTP2GO_API_KEY`). Verifieer daar ook het afzenderdomein onder Sending, Verified Senders. `CONTACT_FROM_EMAIL` moet op dat domein staan. `CONTACT_TO_EMAIL` is de inbox die de berichten ontvangt.
 - **GTM-ID:** in Google Tag Manager, bij de container, een code die begint met `GTM-`. Die komt in `NEXT_PUBLIC_GTM_ID`. Zonder die code laadt de site geen Tag Manager.
 
 ## Cookies en statistieken
@@ -76,7 +76,7 @@ Zet verbeteringen aan het template ook in `CHANGELOG.md`, zodat je weet wat je n
 - `src/config/site.ts` is ingevuld, inclusief KvK-nummer en btw-nummer.
 - `url` in `site.ts` en `NEXT_PUBLIC_SITE_URL` zijn het echte domein.
 - De testsleutels van Turnstile zijn vervangen door de sleutels van het klantdomein.
-- Het Resend-domein is geverifieerd en er is een testmail aangekomen.
+- Het SMTP2GO-domein staat op Verified en er is een testmail aangekomen.
 - Elke pagina heeft een eigen titel, omschrijving en canonical.
 - De voorbeeldtekst op de juridische pagina's is vervangen door tekst van de klant.
 - De Rich Results Test van Google is gedraaid op de homepage en de dienstenpagina.

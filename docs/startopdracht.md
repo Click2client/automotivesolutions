@@ -17,7 +17,7 @@ Deze map bevat al `STARTOPDRACHT.md` en de map `cursor-rules/`, en `create-next-
 - Lees alle regels in `.cursor/rules/` en volg ze vanaf nu bij alles wat je bouwt.
 
 ## 4. Installeer de benodigde pakketten
-`npm install zod resend server-only`
+`npm install zod server-only`
 
 ## 5. Bouw het template volgens de regels
 Gebruik overal duidelijke **voorbeelddata** (bv. "Voorbeeldbedrijf B.V.", `https://www.voorbeeldbedrijf.nl`, fictief adres en KvK-nummer), zodat meteen zichtbaar is wat per klant aangepast moet worden.
@@ -38,9 +38,9 @@ Gebruik overal duidelijke **voorbeelddata** (bv. "Voorbeeldbedrijf B.V.", `https
 - UI-bouwstenen in `src/components/ui/`: Button, Card, Container, Input, Textarea.
 - `src/components/seo/JsonLd.tsx` en `src/lib/seo.ts`.
 - `src/app/sitemap.ts` en `src/app/robots.ts` (preview-omgevingen blokkeren).
-- Een werkend contactformulier op `/contact`: Server Action, Zod-validatie, honeypot, Cloudflare Turnstile met verificatie op de server, versturen via Resend, en een privacytekst bij de knop.
-- `src/lib/env.ts` met Zod-validatie. Zorg dat `npm run build` ook slaagt zonder ingevulde Resend-sleutel: als de mailvariabelen ontbreken, meldt het formulier netjes dat verzenden (nog) niet is ingesteld in plaats van te crashen.
-- `.env.example` met: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`, `NEXT_PUBLIC_ANALYTICS_DEBUG`, `NEXT_PUBLIC_TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY`, `RESEND_API_KEY`, `CONTACT_FROM_EMAIL`, `CONTACT_TO_EMAIL`, elk met een Nederlandse toelichting. Vul voor Turnstile de openbare testsleutels van Cloudflare in.
+- Een werkend contactformulier op `/contact`: Server Action, Zod-validatie, honeypot, Cloudflare Turnstile met verificatie op de server, versturen via SMTP2GO, en een privacytekst bij de knop.
+- `src/lib/env.ts` met Zod-validatie. Zorg dat `npm run build` ook slaagt zonder ingevulde SMTP2GO-sleutel: als de mailvariabelen ontbreken, meldt het formulier netjes dat verzenden (nog) niet is ingesteld in plaats van te crashen.
+- `.env.example` met: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`, `NEXT_PUBLIC_ANALYTICS_DEBUG`, `NEXT_PUBLIC_TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY`, `SMTP2GO_API_KEY`, `CONTACT_FROM_EMAIL`, `CONTACT_TO_EMAIL`, elk met een Nederlandse toelichting. Vul voor Turnstile de openbare testsleutels van Cloudflare in.
 - Voeg `!.env.example` toe aan `.gitignore`.
 - Maak ook een `.env.local` aan als kopie van `.env.example`, zodat het lokaal direct werkt.
 
@@ -50,11 +50,11 @@ Vervang `README.md` door een Nederlandse handleiding met:
 - **Nieuwe klantsite maken**: op GitHub "Use this template", repo openen in Cursor, `npm install`, `.env.example` kopiëren naar `.env.local` en invullen, `site.ts` en `globals.css` aanpassen, teksten en afbeeldingen vervangen;
 - **Teksten aanpassen**: waar de teksten en afbeeldingen staan (`src/content/` en `public/images/`) en hoe je de AI in Cursor vraagt ze aan te passen;
 - **Publiceren op Vercel**: een Pro-abonnement is nodig voor klantsites, repo importeren in Vercel, env-variabelen invullen bij Settings, Environment Variables, domein koppelen;
-- waar Turnstile-sleutels (Cloudflare-dashboard), de Resend-sleutel en de GTM-ID vandaan komen;
+- waar Turnstile-sleutels (Cloudflare-dashboard), de SMTP2GO-sleutel en de GTM-ID vandaan komen;
 - **Cookies en statistieken**: hoe je een CookieYes-account voor de klant aanmaakt, Google Consent Mode aanzet in CookieYes, in Google Tag Manager de CookieYes-template toevoegt (trigger "Consent Initialization - All Pages") en Google Analytics 4 instelt, en hoe je dat controleert met de voorbeeldmodus van GTM;
 - hoe je een nieuw extern domein toevoegt aan `src/config/security.ts`;
 - de werkwijze met branches en previewversies op Vercel;
-- een checklist voor livegang (site.ts ingevuld, echte Turnstile-sleutels, Resend-domein geverifieerd, metadata per pagina, Rich Results Test, sitemap ingediend in Google Search Console, KvK- en btw-nummer ingevuld, juridische teksten door de klant aangeleverd, cookiemelder en GA4 getest, toegankelijkheid gecontroleerd met Lighthouse en het toetsenbord).
+- een checklist voor livegang (site.ts ingevuld, echte Turnstile-sleutels, SMTP2GO-domein geverifieerd, metadata per pagina, Rich Results Test, sitemap ingediend in Google Search Console, KvK- en btw-nummer ingevuld, juridische teksten door de klant aangeleverd, cookiemelder en GA4 getest, toegankelijkheid gecontroleerd met Lighthouse en het toetsenbord).
 
 ## 7. Controleren
 - Voer `npm run lint` en `npm run build` uit en los alle fouten op.
