@@ -1,10 +1,10 @@
 import type { ImageAsset, PageMeta } from "@/content/types";
 
 const portrait: ImageAsset = {
-  src: "/images/home/rob-nieman.jpg",
-  alt: "Portret van Rob Nieman",
-  width: 1067,
-  height: 1600,
+  src: "/images/home/rob-nieman-presentatie.jpg",
+  alt: "Rob Nieman tijdens een presentatie, met headset",
+  width: 768,
+  height: 1024,
 };
 
 const approachImage: ImageAsset = {

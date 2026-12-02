@@ -49,7 +49,7 @@ export function Hero({ hero }: { hero: HeroContent }) {
               fill
               priority
               sizes="(max-width: 980px) 100vw, 520px"
-              className="object-cover object-[50%_20%] grayscale-[0.3] contrast-105 saturate-[0.85]"
+              className="object-cover object-top grayscale-[0.3] contrast-105 saturate-[0.85]"
             />
             <div
               aria-hidden="true"
