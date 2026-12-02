@@ -31,7 +31,7 @@ export const homeContent = {
     eyebrow: "Rob Nieman · Onafhankelijk adviseur bedrijfsorganisatie",
     title: "De frisse blik die uw organisatie nodig heeft.",
     intro:
-      "Ik licht uw bedrijf door en begeleid u bij logistieke, administratieve en managementzaken. Zo krijgt u uw handen vrij voor wat u het beste kunt: uw onderneming runnen.",
+      "Ik licht uw bedrijf door en begeleid u bij logistieke, administratieve en managementzaken. Zo krijgt u uw handen vrij voor wat u het beste kunt: het runnen van uw onderneming.",
     primaryCta: "Bel Rob direct",
     secondaryCta: "Bekijk werkwijze",
     image: portrait,
@@ -47,8 +47,8 @@ export const homeContent = {
     eyebrow: "Over Rob",
     title: "Ik ken de werkplaats van binnenuit. Daarom kijk ik anders naar uw cijfers.",
     paragraphs: [
-      "Ik werk al mijn hele loopbaan in de automotive. In de werkplaats, bij dealers en in de leiding van bedrijven. Ik weet wat een drukke maandagochtend doet met planning, marge en humeur.",
-      "Sinds een aantal jaren werk ik onafhankelijk, onder de naam Automotive Solutions. Dat betekent: geen importeur, geen softwareleverancier en geen keten achter mij. Ik adviseer alleen in uw belang.",
+      "Ik werk al mijn hele loopbaan in de automotive. In de werkplaats, bij dealers, universele autobedrijven. Ik weet wat een drukke maandagochtend doet met planning, marge en humeur.",
+      "Al meer dan twintig jaar werk ik onafhankelijk, onder de naam Automotive Solutions. Dat betekent: geen importeur, geen softwareleverancier en geen keten achter mij. Ik adviseer alleen in uw belang.",
       "Mijn aanpak is praktisch. Ik begin bij de cijfers die er al zijn en kijk mee op de vloer. Daarna maken we samen een plan dat past bij uw bedrijf en uw mensen.",
     ],
     link: "Maak kennis met Rob",
@@ -84,7 +84,9 @@ export const homeContent = {
         intro: "Zekerheid regelen op de punten die u niet dagelijks ziet.",
         points: [
           "Claims, verzekeringen en garantieclaims richting leveranciers",
+          "Ondersteuning bij geschillen tussen klanten en leveranciers",
           "Personeelscontracten en functioneringsgesprekken",
+          "Personeelsbegeleiding voor nieuwe en bestaande medewerkers",
           "Detachering, noodopvang personeel en technisch callcenter",
         ],
       },
@@ -99,26 +101,21 @@ export const homeContent = {
     points: [
       {
         number: "01",
-        title: "Onafhankelijk en fris",
-        text: "Geen belangen bij leveranciers of ketens. Ik zeg wat ik zie.",
-      },
-      {
-        number: "02",
         title: "Identiteit en imago blijven behouden",
         text: "Uw klanten herkennen uw bedrijf. Dat verandert niet.",
       },
       {
-        number: "03",
+        number: "02",
         title: "De directie houdt de regie",
         text: "U blijft verantwoordelijk. Continuïteit staat voorop.",
       },
       {
-        number: "04",
+        number: "03",
         title: "Medewerkers doen mee",
         text: "Verbeteringen die op de vloer ontstaan, houden stand.",
       },
       {
-        number: "05",
+        number: "04",
         title: "Klaar voor een veranderende markt",
         text: "Elektrificatie, nieuwe merken, krappe arbeidsmarkt. Ik help u voorsorteren.",
       },
